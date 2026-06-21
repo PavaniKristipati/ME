@@ -1,0 +1,8 @@
+{
+  "name": "DODAGUNTA JHANSHI Portfolio",
+  "description": "Professional, interactive developer portfolio for Dodagunta Jhanshi, a computer science student featuring academic projects, certified credentials, and an interactive Gemini AI interviewer chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
